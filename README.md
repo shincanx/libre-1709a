@@ -6,4 +6,6 @@ An original inspired-by DIY perfume recipe for one 20.0g bottle at 18% fragrance
 ![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/shincanx/libre-1709a/rank.svg)
 ![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/shincanx/libre-1709a/reward.svg)
 
+[Bounty on make.fun](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
+
 Bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e
